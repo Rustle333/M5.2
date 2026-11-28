@@ -12,7 +12,9 @@ However SW 34 has been added.
 
 Additionally, definitions have now been created for 0261203668 (USA) DMEs. These are NOT cross compatible. Do not flash a 667 full read onto a 668 DME (or vice versa) as it will not work.
 
-All verified contributions are welcome. The biggest help to this process would be anyone that is able to disassemble the code and identify the routine for EWS delete.
+All verified contributions are welcome.
+
+The EWS delete routine has now been identified: the verifier at bank-0 0xF470 clears the start-permission flag (R82 bit 1) on a rolling-code mismatch. See `scripts/` for a tool that NOPs those clears and re-signs the checksum, along with checksum check/fix helpers and a how-to.
 
 If my work proves helpful to you, donations are appreciated.
 

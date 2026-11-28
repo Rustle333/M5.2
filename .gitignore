@@ -6,3 +6,6 @@ M5.2 ECU Definitions.xml.bak
 M5.2 ECU Definitions.xml.bak
 *.bak
 *.bak
+
+__pycache__/
+*.pyc
